@@ -9,6 +9,7 @@ For every property you can change: name, type and value.
 ![functions](https://github.com/alexandrov-va/QVI/blob/master/screenshots/Selection_005.jpg)
 
 **Note1: after every change in textbox you must press 'Apply changes' to apply changes!**
+
 **Note2: functional dependecies do not replace parameter values physically! They are just top-level after original parameter values**
 
 Use JavaScript to write some functions! In textbox you must write **only function body**! That means: without function header and braces around body ("{" or "}").
